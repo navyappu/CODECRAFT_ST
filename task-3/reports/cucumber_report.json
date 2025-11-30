@@ -1,0 +1,2293 @@
+[
+  {
+    "description": "  As a user\n  I want to login to the SauceDemo website\n  So that I can access the products inventory",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;tc-001---successful-login-with-standard_user-credentials",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "TC-001 - Successful login with standard_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 363728182
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1797690983
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I enter username \"standard_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 81980203
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44993850
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 219413029
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should be redirected to the inventory page",
+            "match": {
+              "location": "steps/login.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12741121
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I should see the \"Products\" title",
+            "match": {
+              "location": "steps/login.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64055021
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "the menu button should be visible",
+            "match": {
+              "location": "steps/login.steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19405956
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 267950070
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 13
+          },
+          {
+            "name": "@bdd",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-002---successful-login-with-problem_user-credentials",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "TC-002 - Successful login with problem_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 848268247
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1429663023
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "I enter username \"problem_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25196237
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17718023
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111914067
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "I should be redirected to the inventory page",
+            "match": {
+              "location": "steps/login.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2000316
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I should see the \"Products\" title",
+            "match": {
+              "location": "steps/login.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11348409
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 260890899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 22
+          },
+          {
+            "name": "@bdd",
+            "line": 22
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-003---successful-login-with-performance_glitch_user-credentials",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "TC-003 - Successful login with performance_glitch_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 750257852
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1615227215
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I enter username \"performance_glitch_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70562076
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47358089
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5116737147
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 35,
+            "name": "I should be redirected to the inventory page",
+            "match": {
+              "location": "steps/login.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1608326
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "I should see the \"Products\" title",
+            "match": {
+              "location": "steps/login.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9105133
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111552120
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 30
+          },
+          {
+            "name": "@bdd",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-004---successful-login-with-error_user-credentials",
+        "keyword": "Scenario",
+        "line": 39,
+        "name": "TC-004 - Successful login with error_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 420705061
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1529264541
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 40,
+            "name": "I enter username \"error_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63350415
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35016992
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 216761206
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "I should be redirected to the inventory page",
+            "match": {
+              "location": "steps/login.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3363411
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "I should see the \"Products\" title",
+            "match": {
+              "location": "steps/login.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23836765
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 182238446
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 38
+          },
+          {
+            "name": "@bdd",
+            "line": 38
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-005---successful-login-with-visual_user-credentials",
+        "keyword": "Scenario",
+        "line": 47,
+        "name": "TC-005 - Successful login with visual_user credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 679374037
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1666660484
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I enter username \"visual_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53554950
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 49,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43076787
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 50,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 210319961
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "I should be redirected to the inventory page",
+            "match": {
+              "location": "steps/login.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4590097
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 52,
+            "name": "I should see the \"Products\" title",
+            "match": {
+              "location": "steps/login.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47038882
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 274816169
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 46
+          },
+          {
+            "name": "@bdd",
+            "line": 46
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-006---verify-login-form-elements-are-present",
+        "keyword": "Scenario",
+        "line": 55,
+        "name": "TC-006 - Verify login form elements are present",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 809649012
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1510073300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 56,
+            "name": "the username field should be visible",
+            "match": {
+              "location": "steps/login.steps.js:97"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10079322
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 57,
+            "name": "the password field should be visible",
+            "match": {
+              "location": "steps/login.steps.js:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7721549
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 58,
+            "name": "the login button should be visible",
+            "match": {
+              "location": "steps/login.steps.js:107"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13087881
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 59,
+            "name": "the login button should be enabled",
+            "match": {
+              "location": "steps/login.steps.js:112"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18411148
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 243159050
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@positive",
+            "line": 54
+          },
+          {
+            "name": "@bdd",
+            "line": 54
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-007---login-fails-with-invalid-username",
+        "keyword": "Scenario",
+        "line": 66,
+        "name": "TC-007 - Login fails with invalid username",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 719575302
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1628877638
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 67,
+            "name": "I enter username \"invalid_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59489483
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 68,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38787660
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 69,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172635267
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 70,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10315134
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 71,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7695157
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 72,
+            "name": "the error message should contain \"Username and password do not match\"",
+            "match": {
+              "location": "steps/login.steps.js:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12975222
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 258098148
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 65
+          },
+          {
+            "name": "@bdd",
+            "line": 65
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-008---login-fails-with-invalid-password",
+        "keyword": "Scenario",
+        "line": 75,
+        "name": "TC-008 - Login fails with invalid password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 787283006
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1476868933
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 76,
+            "name": "I enter username \"standard_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 67037616
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 77,
+            "name": "I enter password \"wrong_password\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44022286
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 78,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 152622482
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 79,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11180661
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 80,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6742700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 81,
+            "name": "the error message should contain \"Username and password do not match\"",
+            "match": {
+              "location": "steps/login.steps.js:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14102944
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 261059709
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 74
+          },
+          {
+            "name": "@bdd",
+            "line": 74
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-009---login-fails-with-invalid-username-and-password",
+        "keyword": "Scenario",
+        "line": 84,
+        "name": "TC-009 - Login fails with invalid username and password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 736083220
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1682634312
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 85,
+            "name": "I enter username \"invalid_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 57256796
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 86,
+            "name": "I enter password \"wrong_password\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43094034
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 87,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 149017202
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 88,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12529066
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 89,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8008642
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 262811806
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 83
+          },
+          {
+            "name": "@bdd",
+            "line": 83
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-010---login-fails-with-locked-out-user-account",
+        "keyword": "Scenario",
+        "line": 92,
+        "name": "TC-010 - Login fails with locked out user account",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 480261421
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1638515722
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 93,
+            "name": "I enter username \"locked_out_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29430523
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 94,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28870472
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 95,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111148560
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 96,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10691901
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 97,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10227608
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 98,
+            "name": "the error message should contain \"locked out\"",
+            "match": {
+              "location": "steps/login.steps.js:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16258153
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 218662082
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 91
+          },
+          {
+            "name": "@bdd",
+            "line": 91
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-011---login-fails-with-empty-username-field",
+        "keyword": "Scenario",
+        "line": 105,
+        "name": "TC-011 - Login fails with empty username field",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 741140948
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1379932151
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 106,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51804677
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 107,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92778695
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 108,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8882527
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 109,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8224225
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 110,
+            "name": "the error message should contain \"Username is required\"",
+            "match": {
+              "location": "steps/login.steps.js:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9533861
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 247814218
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 104
+          },
+          {
+            "name": "@bdd",
+            "line": 104
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-012---login-fails-with-empty-password-field",
+        "keyword": "Scenario",
+        "line": 113,
+        "name": "TC-012 - Login fails with empty password field",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 923527636
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1547178595
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 114,
+            "name": "I enter username \"standard_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48448479
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 115,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 119463589
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 116,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11439957
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 117,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7041603
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 118,
+            "name": "the error message should contain \"Password is required\"",
+            "match": {
+              "location": "steps/login.steps.js:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10997466
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 237133224
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 112
+          },
+          {
+            "name": "@bdd",
+            "line": 112
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-013---login-fails-with-both-username-and-password-fields-empty",
+        "keyword": "Scenario",
+        "line": 121,
+        "name": "TC-013 - Login fails with both username and password fields empty",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 889604954
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1619730446
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 122,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 143014600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 123,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14742547
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 124,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10640335
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 183280740
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 120
+          },
+          {
+            "name": "@bdd",
+            "line": 120
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-014---login-fails-with-whitespace-only-username",
+        "keyword": "Scenario",
+        "line": 127,
+        "name": "TC-014 - Login fails with whitespace-only username",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 824262013
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1646026680
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 128,
+            "name": "I enter username \"   \"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 54877314
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 129,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38071364
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 130,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 147208505
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 131,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12376393
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 132,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7349615
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 232600438
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 126
+          },
+          {
+            "name": "@bdd",
+            "line": 126
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-015---login-fails-with-whitespace-only-password",
+        "keyword": "Scenario",
+        "line": 135,
+        "name": "TC-015 - Login fails with whitespace-only password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 751352318
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1844964325
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 136,
+            "name": "I enter username \"standard_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56313536
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 137,
+            "name": "I enter password \"   \"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51412301
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 138,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 150636143
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 139,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9061005
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 140,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7246503
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 254748623
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@negative",
+            "line": 134
+          },
+          {
+            "name": "@bdd",
+            "line": 134
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-016---error-message-can-be-closed",
+        "keyword": "Scenario",
+        "line": 147,
+        "name": "TC-016 - Error message can be closed",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 941030838
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1891285176
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 148,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 145074104
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 149,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9635849
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 150,
+            "name": "I close the error message",
+            "match": {
+              "location": "steps/login.steps.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 90062987
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 151,
+            "name": "the error message should not be visible",
+            "match": {
+              "location": "steps/login.steps.js:92"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10915037
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 251082782
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@edge-case",
+            "line": 146
+          },
+          {
+            "name": "@bdd",
+            "line": 146
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-017---login-fails-with-uppercase-username-(case-sensitivity)",
+        "keyword": "Scenario",
+        "line": 154,
+        "name": "TC-017 - Login fails with uppercase username (case sensitivity)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 757762687
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1521543996
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 155,
+            "name": "I enter username \"STANDARD_USER\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60673276
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 156,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44289018
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 157,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 151484112
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 158,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10423054
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 159,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6565781
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 239475779
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@edge-case",
+            "line": 153
+          },
+          {
+            "name": "@bdd",
+            "line": 153
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-018---login-fails-with-uppercase-password-(case-sensitivity)",
+        "keyword": "Scenario",
+        "line": 162,
+        "name": "TC-018 - Login fails with uppercase password (case sensitivity)",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 753834297
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1580172732
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 163,
+            "name": "I enter username \"standard_user\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52321473
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 164,
+            "name": "I enter password \"SECRET_SAUCE\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35888256
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 165,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172819988
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 166,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11771329
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 167,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8028372
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 213282232
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@edge-case",
+            "line": 161
+          },
+          {
+            "name": "@bdd",
+            "line": 161
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-019---sql-injection-attempt-is-handled-securely",
+        "keyword": "Scenario",
+        "line": 170,
+        "name": "TC-019 - SQL injection attempt is handled securely",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 661667518
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1468778818
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 171,
+            "name": "I enter username \"' OR '1'='1\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 54669254
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 172,
+            "name": "I enter password \"' OR '1'='1\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37362163
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 173,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142840393
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 174,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11412884
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 175,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7400570
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 244451439
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@security",
+            "line": 169
+          },
+          {
+            "name": "@bdd",
+            "line": 169
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;tc-020---xss-attempt-is-handled-securely",
+        "keyword": "Scenario",
+        "line": 178,
+        "name": "TC-020 - XSS attempt is handled securely",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 784116394
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps/login.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1497690022
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 179,
+            "name": "I enter username \"<script>alert('XSS')</script>\"",
+            "match": {
+              "location": "steps/login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61891431
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 180,
+            "name": "I enter password \"secret_sauce\"",
+            "match": {
+              "location": "steps/login.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36896407
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 181,
+            "name": "I click the login button",
+            "match": {
+              "location": "steps/login.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 163980863
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 182,
+            "name": "I should see an error message",
+            "match": {
+              "location": "steps/login.steps.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10564497
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 183,
+            "name": "I should remain on the login page",
+            "match": {
+              "location": "steps/login.steps.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6809195
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 228580608
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@security",
+            "line": 177
+          },
+          {
+            "name": "@bdd",
+            "line": 177
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "features/login.feature"
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "config": {
+    "configFile": "/home/user/Project/playwright.checkout.config.js",
+    "rootDir": "/home/user/Project/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report-checkout"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results-checkout.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/home/user/Project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/user/Project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "checkout.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/user/Project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/home/user/Project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "checkout.spec.js"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/user/Project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/home/user/Project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "checkout.spec.js"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "checkout.spec.js",
+      "file": "checkout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "E-Commerce Checkout Flow Tests",
+          "file": "checkout.spec.js",
+          "line": 25,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-CHK-001: Complete checkout flow - Add to cart, checkout, and confirm order",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14311,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button[name=\"Submit\"]').or(locator('#add_to_cart button').or(locator('p#add_to_cart button'))) to be visible\u001b[22m\n\u001b[2m    15 × locator resolved to hidden <button type=\"submit\" name=\"Submit\" class=\"exclusive\">…</button>\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button[name=\"Submit\"]').or(locator('#add_to_cart button').or(locator('p#add_to_cart button'))) to be visible\u001b[22m\n\u001b[2m    15 × locator resolved to hidden <button type=\"submit\" name=\"Submit\" class=\"exclusive\">…</button>\u001b[22m\n\n    at HomePage.addFirstProductToCart (/home/user/Project/pages/HomePage.js:115:24)\n    at /home/user/Project/tests/checkout.spec.js:54:5",
+                        "location": {
+                          "file": "/home/user/Project/pages/HomePage.js",
+                          "column": 24,
+                          "line": 115
+                        },
+                        "snippet": "   at ../pages/HomePage.js:115\n\n  113 |     );\n  114 |     \n> 115 |     await addToCartBtn.waitFor({ state: 'visible', timeout: 5000 });\n      |                        ^\n  116 |     await addToCartBtn.click();\n  117 |     \n  118 |     // Wait for modal to appear"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/user/Project/pages/HomePage.js",
+                            "column": 24,
+                            "line": 115
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button[name=\"Submit\"]').or(locator('#add_to_cart button').or(locator('p#add_to_cart button'))) to be visible\u001b[22m\n\u001b[2m    15 × locator resolved to hidden <button type=\"submit\" name=\"Submit\" class=\"exclusive\">…</button>\u001b[22m\n\n\n   at ../pages/HomePage.js:115\n\n  113 |     );\n  114 |     \n> 115 |     await addToCartBtn.waitFor({ state: 'visible', timeout: 5000 });\n      |                        ^\n  116 |     await addToCartBtn.click();\n  117 |     \n  118 |     // Wait for modal to appear\n    at HomePage.addFirstProductToCart (/home/user/Project/pages/HomePage.js:115:24)\n    at /home/user/Project/tests/checkout.spec.js:54:5"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Step 1: Adding product to cart...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-30T16:30:30.227Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/user/Project/test-results/checkout-E-Commerce-Checko-022b8--checkout-and-confirm-order-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/user/Project/test-results/checkout-E-Commerce-Checko-022b8--checkout-and-confirm-order-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/user/Project/pages/HomePage.js",
+                        "column": 24,
+                        "line": 115
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-05ff2490c4bfe18dc48a",
+              "file": "checkout.spec.js",
+              "line": 39,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-11-30T16:30:29.206Z",
+    "duration": 16177.013,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

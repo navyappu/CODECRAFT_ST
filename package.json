@@ -1,0 +1,44 @@
+{
+  "name": "saucedemo-login-tests",
+  "version": "1.0.0",
+  "description": "Automated login test suite for SauceDemo website",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:cucumber": "cucumber-js features/**/*.feature --require 'steps/**/*.js' --require 'support/**/*.js' --format progress-bar --format json:reports/cucumber_report.json --format html:reports/cucumber_report.html",
+    "test:bdd": "npm run test:cucumber",
+    "test:bdd:headed": "HEADED=true npm run test:cucumber",
+    "test:browserstack": "node scripts/run-browserstack-tests.js all",
+    "test:browserstack:chrome": "node scripts/run-browserstack-tests.js chrome",
+    "test:browserstack:firefox": "node scripts/run-browserstack-tests.js firefox",
+    "test:browserstack:safari": "node scripts/run-browserstack-tests.js safari",
+    "test:browserstack:edge": "node scripts/run-browserstack-tests.js edge",
+    "test:browserstack:direct": "playwright test --config=playwright.browserstack.config.js tests/browserstack-login.spec.js",
+    "test:checkout": "playwright test --config=playwright.checkout.config.js",
+    "test:checkout:headed": "playwright test --config=playwright.checkout.config.js --headed",
+    "test:checkout:ui": "playwright test --config=playwright.checkout.config.js --ui",
+    "test:checkout:debug": "playwright test --config=playwright.checkout.config.js --debug",
+    "test:checkout:report": "playwright show-report playwright-report-checkout"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "login",
+    "bdd",
+    "cucumber",
+    "gherkin"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@cucumber/cucumber": "^10.3.1",
+    "playwright": "^1.40.0"
+  }
+}
+
